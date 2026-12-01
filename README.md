@@ -4,7 +4,7 @@ A collection of Python projects I build while learning programming. It started w
 Featured Project: Gesture Mouse
 Control your Windows PC with just your hands. Gesture Mouse uses your webcam and hand tracking to move the cursor, click, drag, scroll, change volume and more, with no special hardware.
 
-Website: gesturemouse.xyz
+Website: https://gesturemouse.xyz
 
 Download
 GestureMouse_Setup.exe (Windows installer, about 116 MB)
